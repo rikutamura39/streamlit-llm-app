@@ -1,8 +1,12 @@
-from dotenv import load_dotenv
-load_dotenv()
-
 import os
 import streamlit as st
+
+try:
+    from dotenv import load_dotenv
+    load_dotenv()
+except ImportError:
+    pass
+
 from langchain_openai import ChatOpenAI
 from langchain_core.messages import SystemMessage, HumanMessage
 
